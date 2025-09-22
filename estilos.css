@@ -2,50 +2,91 @@ body{
     margin: 0;
     font-family: 'Open Sans', sans-serif;
 }
+
 header{
     height: 65px;
-    background-color: #0c1457;
+    background: linear-gradient(to right, #05043d, #0400e1);
     color: white;
     display: flex;
     align-items: center;
     padding-left: 25px;
 }
+
 .cara{
     border-radius: 500px;
     height: 200px;
 }
-.uno{
-    width: 100%;
+
+.dos{
     display: flex;
-    flex-direction: row;
+    flex-direction: column;
     justify-content: center;
+    align-items: center;
+    flex-direction: column;
     height: calc(100vh - 65px);
-    background-color: #0c0a34;
+    background: linear-gradient(to bottom, #0400e1, #05043d);
     color: white;
-    /* padding-top: 10%; */
+    text-align: center;
 }
+
+.boton-perfil{
+    padding: 12px 24px;
+    font-size: 16px;
+    font-weight: bold;
+    color:#ffffff;
+    background: radial-gradient(circle, #130590, #05043d);
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.boton-perfil.oculto{
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.3s ease;
+}
+
+.boton-perfil:hover{
+    transform: scale(1.05);
+    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.4);
+}
+
 .caja-central{
-    margin-top: 10%;
     width: 50%;
     display: flex;
     flex-direction: row;
     border-radius: 20px;
     overflow: hidden;
     height: 50%;
+    opacity: 0;
+    max-height: 0;
+    overflow: hidden;
+    transform: scale(0.95);
+    transition: opacity 0.5s ease, max-height .1s ease, transform 8s ease;
 }
+
+.caja-central.activa{
+    opacity: 1;
+    max-height: 1000px;
+    transform: scale(1);
+}
+
 .caja-cara{
     display: flex;
     justify-content: center;
     align-items: center;
     width: 40%;
-    background-color: #7f1515;
+    background: radial-gradient(circle, #000000, #0e6112);
 }
+
 .caja-presentacion{
     display: flex;
     justify-content: center;
     align-items: center;
     width: 60%;
-    background-color: #F2F2F2;
+    background: linear-gradient(to right, #F2F2F2, #a4a2a2);
     color: #303030;
     padding: 10px;
 }

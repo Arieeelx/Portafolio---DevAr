@@ -6,6 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>DevAr - Portafolio 😎</title>
     <link rel="stylesheet" href="estilos.css">
+    <link rel="icon" href="ariel.png">
 
 </head>
 
@@ -14,21 +15,48 @@
 </style>
 
 <body>
-    <header>
-        <h3> Bienvenido </h3>
-    </header>
     <section class="uno">
-        <div class="caja-central">
-            <div class="caja-cara">  
-                <p>Aquí Imagen Yo</p>          
-            </div>
-            <div class="caja-presentacion">
-                <div>    
-                    <h1>Bienvenido</h1>
-                    <p class="presentacion">
-                        Mi nombre es Ariel Sereño Aceituno, soy estudiante del Instituto Profesional IACC de la carrera Analista Programador. 
-                    </p>
-                </div>
-            </div>
+        <div>
+            <header>
+                <h3> Mi portafolio </h3>
+            </header>
+        </div>
+        <div>
+
+        </div>
+        <div>
+
         </div>
     </section>
+    <section class="dos">
+        <button class = "boton-perfil" id="botonPerfil" onclick="mostrarCaja()">¿Quieres saber de mi?</button>
+            <div class="caja-central" id="cajaCentral">
+                <div class="caja-cara">  
+                    <img src="arieldev1.png" alt="Imagen personal">         
+                </div>
+                <div class="caja-presentacion">
+                    <div>    
+                        <h1>Bienvenido</h1>
+                        <p class="presentacion">
+                            Mi nombre es Ariel Sereño Aceituno, soy estudiante del Instituto Profesional IACC de la carrera Analista Programador. 
+                        </p>
+                    </div>
+                </div>
+            </div>
+    </section>
+
+    <script>
+        function mostrarCaja() {
+            const caja = document.getElementById("cajaCentral");
+            const boton = document.getElementById("botonPerfil")
+
+            caja.classList.toggle("activa");
+
+            if (caja.classList.contains("activa")) {
+                boton.classList.add("oculto");
+            } else {
+                boton.classList.remove("oculto");
+            }
+        }
+    </script>
+</body>
