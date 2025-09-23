@@ -23,8 +23,8 @@ header{
     justify-content: center;
     align-items: center;
     flex-direction: column;
-    height: calc(100vh - 65px);
     background: linear-gradient(to bottom, #0400e1, #05043d);
+    height: calc(100vh - 65px);
     color: white;
     text-align: center;
 }
@@ -90,3 +90,40 @@ header{
     color: #303030;
     padding: 10px;
 }
+
+h6{
+    font-size: small;
+}
+
+.flecha-abajo{
+    font-size: 32px;
+    color: white;
+    margin-top: 20px;
+    cursor: pointer;
+    animation: saltar 1.5s infinite;
+    transition: opacity .3s ease;
+    opacity: 0;
+}
+
+.caja-central.activa + .flecha-abajo{
+    opacity: 1;
+}
+
+@keyframes saltar{
+    0% { transform: translateY(0); }
+    50% { transform: translateY(10px); }
+    100% { transform: translateY(0); }
+}
+
+.tres{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    height: 100vh;
+    background: radial-gradient(circle, #130590, #05043d);
+    color: white;
+    text-align: center;
+}
+
